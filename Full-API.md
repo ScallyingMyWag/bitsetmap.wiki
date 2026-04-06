@@ -1,6 +1,16 @@
 ## Caution! None of the API is safe against fuzzed random integer inputs.
 Contract is: Keys came from the container. Under that contract, ```try_X()``` is safe.
 
+## Beginner API
+| API | Suggestion |
+| --- | --- |
+| Constructor | Use any |
+| Insertion | Use: ```emplace()``` or ```insert()``` |
+| Erase | Use: ```erase(iterator)``` or ```try_erase(handle)``` |
+| Access | Use: ```try_at(handle)``` or ```*iterator``` |
+| Helpers | Use: ```is_alive(handle)```, ```size()```, ```is_empty()```, ```reserve(elements)``` |
+| AVOID | ```at()```, ```density()```, ```compress()```, ```shrink_to_fit()```, ```clear()```, Branched iterators |
+
 ## API
 | Template Parameters | Description |
 | --- | --- |
