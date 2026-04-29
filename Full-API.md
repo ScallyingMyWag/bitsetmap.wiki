@@ -9,7 +9,7 @@ Contract is: Keys came from the container. Under that contract, ```try_X()``` is
 | Erase | Use: ```erase(iterator)``` or ```try_erase(handle)``` |
 | Access | Use: ```try_at(handle)``` or ```*iterator``` |
 | Helpers | Use: ```is_alive(handle)```, ```size()```, ```is_empty()```, ```reserve(elements)``` |
-| AVOID | ```at()```, ```density()```, ```compress()```, ```shrink_to_fit()```, ```clear()```, Branched iterators |
+| AVOID | ```at()```, ```density()```, ```compress()```, ```shrink_to_fit()```, ```clear()``` |
 
 ## API
 | Template Parameters | Description |
@@ -141,12 +141,6 @@ Contract is: Keys came from the container. Under that contract, ```try_X()``` is
 | ```[[nodiscard]] const_iterator cbegin()``` | Returns const iterator to first element using bitscan iteration. Not O(1) |
 | ```[[nodiscard]] const_iterator cend()``` | Returns const iterator one past the conatiner end. ```operator++``` and ```operator--``` are invalid. O(1) |
 | ```[[nodiscard]] const_iterator clast()``` | Returns const iterator one past the last element using bitscan iteration. O(1) |
-| ```[[nodiscard]] branched_iterator begin_branched()``` | Returns iterator to first element using branched iteration. Not O(1) |
-| ```[[nodiscard]] branched_iterator end_branched()``` | Returns iterator one past the conatiner end. ```operator++``` and ```operator--``` are invalid. O(1) |
-| ```[[nodiscard]] branched_iterator last_branched()``` | Returns iterator one past the last element using branched iteration. O(1) |
-| ```[[nodiscard]] const_branched_iterator cbegin_branched()``` | Returns const iterator to first element using branched iteration. Not O(1) |
-| ```[[nodiscard]] const_branched_iterator cend_branched()``` | Returns const iterator one past the conatiner end. ```operator++``` and ```operator--``` are invalid. O(1) |
-| ```[[nodiscard]] const_branched_iterator clast_branched()``` | Returns const iterator one past the last element using branched iteration. O(1) |
 
 - remap map is not user constructable.
 
